@@ -1,0 +1,36 @@
+# Julia / package artifacts
+*.ji
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+deps/
+build/
+dist/
+.julia/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+*~
+
+# Generated outputs (keep folders, optionally allow curated samples)
+/plots/*
+!/plots/.gitkeep
+!/plots/samples/**
+
+/animations/*
+!/animations/.gitkeep
+!/animations/samples/**
+
+# Common media outputs (in case they land elsewhere)
+*.gif
+*.mp4
+*.avi
+*.mov
+
